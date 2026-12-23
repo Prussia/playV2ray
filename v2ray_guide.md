@@ -54,19 +54,13 @@ A：本来不想选这个命令，想用v2ray这个命令的，但是v2ray已经
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 Vmess+websocket+TLS+Nginx+Website 优化版本
 wget -N --no-check-certificate -q -O install.sh "https://raw.githubusercontent.com/paniy/V2Ray_ws-tls_bash_onekey/master/install.sh" && chmod +x install.sh && bash install.sh
+
+macOS · x86_64 · DMG disk image
+
+https://en.v2rayn.org/download/
+
+https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-64.dmg
 
 
